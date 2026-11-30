@@ -49,6 +49,12 @@ button, input, select, textarea {
 }
 
 /* THE MAIN CONTENT */
+:root {
+  --accent-color: #491f42;
+  --shadow-color: #cbc7c5;
+  --offset: 72px;
+}
+
 @font-face {
     font-family: 'Alex Brush';
     src: url('/fonts/AlexBrush-Regular.woff2') format('woff2'),
@@ -61,6 +67,7 @@ button, input, select, textarea {
 body {
   background-color: #f8f5f2;
   font-family: var(--system-font-default), var(--system-font-top);
+  color: #110c06;
 }
 
 aside {
@@ -83,7 +90,7 @@ header {
   margin-top: 224px;
   padding: 24px;
   width: 100%;
-  background-color: #111a;
+  background-color: #110c06aa;
 }
 
 h1 {
@@ -117,7 +124,7 @@ main {
 }
 
 section.upper {
-  padding: 152px 152px 56px 72px;
+  padding: 152px 152px 56px var(--offset);
   font-size: x-large;
   font-weight: 500;
 
@@ -127,10 +134,10 @@ section.upper {
 }
 
 form {
-    padding: 16px 0 40px 72px;
+    padding: 16px 0 40px var(--offset);
     min-width: fit-content;
     background-color: white;
-    box-shadow: 0 4px 8px #cbc7c5;
+    box-shadow: 0 4px 8px var(--shadow-color);
 
   & p {
     font-size: x-large;
@@ -171,7 +178,7 @@ input {
   &:focus {
     border: 2px solid #06c;
     outline: none;
-    box-shadow: 2px 2px 4px #cbc7c5;
+    box-shadow: 2px 2px 4px var(--shadow-color);
   }
 
   &:user-invalid {
@@ -180,7 +187,7 @@ input {
 }
 
 section.lower {
-  padding: 40px 152px 0 72px;
+  padding: 40px 152px 0 var(--offset);
 
   & p {
     margin: 40px 0 152px 0;
@@ -189,7 +196,7 @@ section.lower {
     & a {
       text-decoration: none;
       font-weight: 500;
-      color: #3b1536;
+      color: var(--accent-color);
     }
   }
 }
@@ -198,7 +205,7 @@ button {
   border: none;
   border-radius: 8px;
   padding: 16px 56px;
-  background-color: #3b1536;
+  background-color: var(--accent-color);
   font-size: large;
   font-weight: 500;
   text-transform: capitalize;
