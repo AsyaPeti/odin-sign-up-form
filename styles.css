@@ -123,11 +123,11 @@ footer {
 main {
   flex: 1;
   margin-left: calc(2 / 3 * 100vh);
-  min-height: 100%;
+  min-height: 100vh;
 }
 
 section.upper {
-  padding: 152px 16px 56px var(--offset);
+  padding: 144px 16px 56px var(--offset);
   max-width: 75ch;
   font-size: x-large;
   font-weight: 500;
@@ -193,7 +193,7 @@ section.lower {
   padding: 40px 16px 0 var(--offset);
 
   & p {
-    margin: 40px 0 152px 0;
+    margin: 40px 0 144px 0;
     font-size: large;
 
     & a {
