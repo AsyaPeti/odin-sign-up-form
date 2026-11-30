@@ -49,8 +49,8 @@ button, input, select, textarea {
 /* THE MAIN CONTENT */
 @font-face {
     font-family: 'Alex Brush';
-    src: url('/fonts/AlexBrush-Regular.woff2') format('woff2'),
-        url('/fonts/AlexBrush-Regular.woff') format('woff');
+    src: url('fonts/AlexBrush-Regular.woff2') format('woff2'),
+        url('fonts/AlexBrush-Regular.woff') format('woff');
     font-weight: normal;
     font-style: normal;
     font-display: swap;
@@ -76,7 +76,7 @@ aside {
   height: 100vh;
   aspect-ratio: 2 / 3;
   background:
-    url("/img/Photo-by-Milada-Vigerova-on-Unsplash.jpg")
+    url("img/Photo-by-Milada-Vigerova-on-Unsplash.jpg")
     center / auto 100vh no-repeat;
   overflow: hidden;
   color: white;
