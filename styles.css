@@ -126,7 +126,7 @@ section.upper {
 form {
     padding: 16px 0 40px 72px;
     background-color: white;
-    box-shadow: 0 4px 4px #1113;
+    box-shadow: 0 4px 8px #cbc7c5;
 
   & p {
     font-size: x-large;
@@ -156,13 +156,23 @@ label {
 
 input {
   margin-top: 4px;
-  border: 1px solid #1112;
+  border: 2px solid #ebe7e5;
   border-radius: 4px;
   padding: 0.3rem;
   width: 272px;
   background-color: #f8f5f244;
   font-size: 1rem;
   text-transform: initial;
+
+  &:focus {
+    border: 2px solid #06c;
+    outline: none;
+    box-shadow: 2px 2px 4px #cbc7c5;
+  }
+
+  &:user-invalid {
+    border: 2px solid #c00;
+  }
 }
 
 section.lower {
