@@ -67,9 +67,11 @@ aside {
   position: fixed;
   height: 100vh;
   aspect-ratio: 2 / 3;
+  max-width: min-content;
   background-image: url("/img/Photo-by-Milada-Vigerova-on-Unsplash.jpg");
-  background-size: cover;
+  background-size: auto 100vh;
   background-repeat: no-repeat;
+  overflow: hidden;
   color: white;
 }
 
@@ -98,6 +100,7 @@ footer {
 
   & p {
     width: 100%;
+    max-width: none;
     font-size: small;
     text-align: center;
 
@@ -125,6 +128,7 @@ section.upper {
 
 form {
     padding: 16px 0 40px 72px;
+    min-width: fit-content;
     background-color: white;
     box-shadow: 0 4px 8px #cbc7c5;
 
