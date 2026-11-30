@@ -49,12 +49,6 @@ button, input, select, textarea {
 }
 
 /* THE MAIN CONTENT */
-:root {
-  --accent-color: #491f42;
-  --shadow-color: #cbc7c5;
-  --offset: 72px;
-}
-
 @font-face {
     font-family: 'Alex Brush';
     src: url('/fonts/AlexBrush-Regular.woff2') format('woff2'),
@@ -64,10 +58,18 @@ button, input, select, textarea {
     font-display: swap;
 }
 
+:root {
+  --offset: 72px;
+  --accent-color: #491f42;
+  --font-color: #110c06;
+  --light-background: #f8f5f2;
+  --shadow-color: #cbc7c5;
+}
+
 body {
-  background-color: #f8f5f2;
+  background-color: var(--light-background);
   font-family: var(--system-font-default), var(--system-font-top);
-  color: #110c06;
+  color: var(--font-color);
 }
 
 aside {
@@ -90,7 +92,7 @@ header {
   margin-top: 224px;
   padding: 24px;
   width: 100%;
-  background-color: #110c06aa;
+  background-color: rgb(from var(--font-color) r g b / 0.67);
 }
 
 h1 {
@@ -171,7 +173,7 @@ input {
   border-radius: 4px;
   padding: 0.3rem;
   width: 272px;
-  background-color: #f8f5f244;
+  background-color: rgb(from var(--light-background) r g b / 0.25);
   font-size: 1rem;
   text-transform: initial;
 
